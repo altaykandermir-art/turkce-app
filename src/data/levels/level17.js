@@ -1,0 +1,60 @@
+export default {
+  id: 17,
+  title: 'Hobbies & free time',
+  titleUk: 'Хобі і вільний час',
+  emoji: '⚽',
+  blurbUk: 'Слова про хобі та вільний час турецькою.',
+  grammar: {
+    titleUk: 'Хобі і вільний час',
+    pointsUk: [
+      '«Я люблю щось» — іменник + закінчення -i/-ı + «severim»: müziği severim (люблю музику).',
+      '«Я люблю щось робити» — дієслово + «-mayı/-meyi severim»: yüzmeyi severim (люблю плавати).',
+      'Звичні дії (щодня, зазвичай) — час на -er/-ir: her gün spor yaparım (я щодня займаюся спортом).',
+    ],
+    examples: [
+      { tr: 'Futbol oynamayı severim.', uk: 'Я люблю грати у футбол.' },
+      { tr: 'Her gece kitap okurum.', uk: 'Щовечора я читаю книгу.' },
+      { tr: 'Resim yapmayı severim.', uk: 'Я люблю малювати.' },
+    ],
+  },
+  cards: [
+    { tr: 'hobi', uk: 'хобі', pron: 'хо-бі', ex: { tr: 'Benim hobim müzik.', uk: 'Моє хобі — музика.' } },
+    { tr: 'futbol', uk: 'футбол', pron: 'фут-бол', ex: { tr: 'Futbol oynamayı severim.', uk: 'Я люблю грати у футбол.' } },
+    { tr: 'müzik', uk: 'музика', pron: 'мю-зік', ex: { tr: 'Müzik dinliyorum.', uk: 'Я слухаю музику.' } },
+    { tr: 'kitap', uk: 'книга', pron: 'кі-тап', ex: { tr: 'Her gece kitap okurum.', uk: 'Щовечора я читаю книгу.' } },
+    { tr: 'film', uk: 'фільм', pron: 'фільм', ex: { tr: 'Bu film çok güzel.', uk: 'Цей фільм дуже гарний.' } },
+    { tr: 'resim', uk: 'малюнок', pron: 'ре-сім', ex: { tr: 'Resim yapmayı severim.', uk: 'Я люблю малювати.' } },
+    { tr: 'dans', uk: 'танець', pron: 'данс', ex: { tr: 'Dans etmeyi çok severim.', uk: 'Я дуже люблю танцювати.' } },
+    { tr: 'yüzmek', uk: 'плавати', pron: 'йюз-мек', ex: { tr: 'Denizde yüzmek güzel.', uk: 'Плавати в морі приємно.' } },
+    { tr: 'koşmak', uk: 'бігати', pron: 'кош-мак', ex: { tr: 'Sabah koşmak isterim.', uk: 'Хочу бігати вранці.' } },
+    { tr: 'oyun', uk: 'гра', pron: 'ой-ун', ex: { tr: 'Bu oyun çok eğlenceli.', uk: 'Ця гра дуже весела.' } },
+    { tr: 'gitar', uk: 'гітара', pron: 'гі-тар', ex: { tr: 'Gitar çalmayı öğreniyorum.', uk: 'Я вчуся грати на гітарі.' } },
+    { tr: 'fotoğraf', uk: 'фото', pron: 'фо-то-раф', ex: { tr: 'Güzel fotoğraf çektim.', uk: 'Я зробив гарне фото.' } },
+    { tr: 'yürüyüş', uk: 'прогулянка', pron: 'йю-рю-йюш', ex: { tr: 'Uzun bir yürüyüş yaptık.', uk: 'Ми зробили довгу прогулянку.' } },
+    { tr: 'spor', uk: 'спорт', pron: 'спор', ex: { tr: 'Her gün spor yaparım.', uk: 'Я щодня займаюся спортом.' } },
+    { tr: 'seyahat', uk: 'подорож', pron: 'сей-а-хат', ex: { tr: 'Seyahat etmeyi severim.', uk: 'Я люблю подорожувати.' } },
+    { tr: 'bisiklet', uk: 'велосипед', pron: 'бі-сік-лет', ex: { tr: 'Bisiklet sürmek eğlenceli.', uk: 'Кататися на велосипеді весело.' } },
+    { tr: 'şarkı', uk: 'пісня', pron: 'шар-ки', ex: { tr: 'Bu şarkı çok güzel.', uk: 'Ця пісня дуже гарна.' } },
+    { tr: 'yemek yapmak', uk: 'готувати', pron: 'йе-мек йап-мак', ex: { tr: 'Yemek yapmak hobim.', uk: 'Готувати — моє хобі.' } },
+    { tr: 'satranç', uk: 'шахи', pron: 'сат-ранч', ex: { tr: 'Dedemle satranç oynarım.', uk: 'Я граю в шахи з дідусем.' } },
+    { tr: 'bahçe işi', uk: 'садівництво', pron: 'бах-че і-ші', ex: { tr: 'Annem bahçe işi yapar.', uk: 'Моя мама займається садівництвом.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Вільний час',
+      lines: [
+        { who: 'A', tr: 'Hobin ne?', uk: 'Яке в тебе хобі?' },
+        { who: 'B', tr: 'Futbol oynamayı severim.', uk: 'Я люблю грати у футбол.' },
+        { who: 'A', tr: 'Ben de müzik dinlerim.', uk: 'А я слухаю музику.' },
+        { who: 'B', tr: 'Birlikte film izleyelim mi?', uk: 'Подивимось разом фільм?' },
+      ],
+    },
+    {
+      titleUk: 'Вихідні',
+      lines: [
+        { who: 'A', tr: 'Hafta sonu ne yaparsın?', uk: 'Що ти робиш на вихідних?' },
+        { who: 'B', tr: 'Kitap okurum ve koşarım.', uk: 'Читаю книгу і бігаю.' },
+      ],
+    },
+  ],
+}

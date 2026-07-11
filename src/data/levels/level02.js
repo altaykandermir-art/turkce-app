@@ -1,0 +1,52 @@
+export default {
+  id: 2,
+  title: 'Numbers 1-20 and beyond',
+  titleUk: 'Числа 1–20 і далі',
+  emoji: '🔢',
+  blurbUk: 'Рахуємо турецькою: від одного до тисячі та скільки років.',
+  grammar: {
+    titleUk: 'Числа й іменник у однині',
+    pointsUk: [
+      'Числа незмінні — форма не залежить від того, що рахуємо.',
+      'Після числа іменник завжди стоїть в однині: üç kitap («три книги»), а не üç kitaplar.',
+      'Слово kaç означає «скільки / котрий»: Kaç yaşındasın? — «скільки тобі років?».',
+    ],
+    examples: [
+      { tr: 'İki kardeşim var.', uk: 'У мене двоє братів/сестер.' },
+      { tr: 'Sen kaç yaşındasın?', uk: 'Скільки тобі років?' },
+    ],
+  },
+  cards: [
+    { tr: 'sıfır', uk: 'нуль', pron: 'си-фир', ex: { tr: 'Sıcaklık sıfır derece.', uk: 'Температура нуль градусів.' } },
+    { tr: 'bir', uk: 'один', pron: 'бір', ex: { tr: 'Bir kahve lütfen.', uk: 'Одну каву, будь ласка.' } },
+    { tr: 'iki', uk: 'два', pron: 'і-кі', ex: { tr: 'İki kardeşim var.', uk: 'У мене двоє братів/сестер.' } },
+    { tr: 'üç', uk: 'три', pron: 'юч', ex: { tr: 'Saat üç.', uk: 'Третя година.' } },
+    { tr: 'dört', uk: 'чотири', pron: 'дьорт', ex: { tr: 'Dört mevsim var.', uk: 'Є чотири пори року.' } },
+    { tr: 'beş', uk: 'п’ять', pron: 'беш', ex: { tr: 'Beş dakika bekle.', uk: 'Зачекай п’ять хвилин.' } },
+    { tr: 'altı', uk: 'шість', pron: 'ал-ти', ex: { tr: 'Altı yumurta aldım.', uk: 'Я купила шість яєць.' } },
+    { tr: 'yedi', uk: 'сім', pron: 'є-ді', ex: { tr: 'Bir haftada yedi gün var.', uk: 'У тижні сім днів.' } },
+    { tr: 'sekiz', uk: 'вісім', pron: 'се-кіз', ex: { tr: 'Saat sekizde kalkarım.', uk: 'Я встаю о восьмій.' } },
+    { tr: 'dokuz', uk: 'дев’ять', pron: 'до-куз', ex: { tr: 'Dokuz yaşında.', uk: 'Їй дев’ять років.' } },
+    { tr: 'on', uk: 'десять', pron: 'он', ex: { tr: 'On parmağım var.', uk: 'У мене десять пальців.' } },
+    { tr: 'on bir', uk: 'одинадцять', pron: 'он бір', ex: { tr: 'Saat on bir.', uk: 'Одинадцята година.' } },
+    { tr: 'on iki', uk: 'дванадцять', pron: 'он і-кі', ex: { tr: 'Bir yılda on iki ay var.', uk: 'У році дванадцять місяців.' } },
+    { tr: 'on beş', uk: 'п’ятнадцять', pron: 'он беш', ex: { tr: 'On beş dakika sürer.', uk: 'Це триває п’ятнадцять хвилин.' } },
+    { tr: 'yirmi', uk: 'двадцять', pron: 'йір-мі', ex: { tr: 'Yirmi lira verdim.', uk: 'Я дала двадцять лір.' } },
+    { tr: 'otuz', uk: 'тридцять', pron: 'о-туз', ex: { tr: 'Otuz yaşındayım.', uk: 'Мені тридцять років.' } },
+    { tr: 'kırk', uk: 'сорок', pron: 'кирк', ex: { tr: 'Kırk kişi geldi.', uk: 'Прийшло сорок людей.' } },
+    { tr: 'elli', uk: 'п’ятдесят', pron: 'ел-лі', ex: { tr: 'Elli sayfa okudum.', uk: 'Я прочитала п’ятдесят сторінок.' } },
+    { tr: 'yüz', uk: 'сто', pron: 'юз', ex: { tr: 'Yüz metre koştum.', uk: 'Я пробіг сто метрів.' } },
+    { tr: 'bin', uk: 'тисяча', pron: 'бін', ex: { tr: 'Bin teşekkür!', uk: 'Тисяча подяк!' } },
+    { tr: 'Kaç yaşındasın?', uk: 'Скільки тобі років?', pron: 'кач я-шин-да-син', ex: { tr: 'Sen kaç yaşındasın?', uk: 'Скільки тобі років?' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Скільки років?',
+      lines: [
+        { who: 'A', tr: 'Kaç yaşındasın?', uk: 'Скільки тобі років?' },
+        { who: 'B', tr: 'Yirmi beş yaşındayım. Ya sen?', uk: 'Мені двадцять п’ять. А тобі?' },
+        { who: 'A', tr: 'Ben otuz yaşındayım.', uk: 'Мені тридцять.' },
+      ],
+    },
+  ],
+}

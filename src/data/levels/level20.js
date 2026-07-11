@@ -1,0 +1,61 @@
+export default {
+  id: 20,
+  title: 'Food & cooking',
+  titleUk: 'Їжа і кухня',
+  emoji: '🍲',
+  blurbUk: 'Слова про їжу та приготування турецькою.',
+  grammar: {
+    titleUk: 'Готуємо: інфінітив і кількість',
+    pointsUk: [
+      'Інфінітив дієслова закінчується на -mek або -mak (за гармонією голосних): pişirmek = готувати, yapmak = робити.',
+      'yemek yapmak = готувати їжу; kesmek = різати.',
+      '«Трохи» = biraz, «багато» = çok: biraz tuz = трохи солі, çok şeker = багато цукру.',
+      'У рецептах уживають наказову форму (просто основа дієслова): ekle = додай, koy = поклади, kes = поріж.',
+    ],
+    examples: [
+      { tr: 'Biraz tuz ekle.', uk: 'Додай трохи солі.' },
+      { tr: 'Yemek pişirmek istiyorum.', uk: 'Я хочу приготувати їжу.' },
+      { tr: 'Tavaya biraz yağ koy.', uk: 'Налий трохи олії на сковороду.' },
+    ],
+  },
+  cards: [
+    { tr: 'ekmek', uk: 'хліб', pron: 'ек-мек', ex: { tr: 'Taze ekmek aldım.', uk: 'Я купила свіжий хліб.' } },
+    { tr: 'su', uk: 'вода', pron: 'су', ex: { tr: 'Bir bardak su içtim.', uk: 'Я випив склянку води.' } },
+    { tr: 'süt', uk: 'молоко', pron: 'сют', ex: { tr: 'Sabah süt içerim.', uk: 'Уранці я п’ю молоко.' } },
+    { tr: 'peynir', uk: 'сир', pron: 'пей-нір', ex: { tr: 'Kahvaltıda peynir yerim.', uk: 'На сніданок я їм сир.' } },
+    { tr: 'yumurta', uk: 'яйце', pron: 'ю-мур-та', ex: { tr: 'İki yumurta pişirdim.', uk: 'Я приготував два яйця.' } },
+    { tr: 'et', uk: 'м’ясо', pron: 'ет', ex: { tr: 'Bu et çok taze.', uk: 'Це м’ясо дуже свіже.' } },
+    { tr: 'tavuk', uk: 'курка', pron: 'та-вук', ex: { tr: 'Akşam tavuk yedik.', uk: 'Увечері ми їли курку.' } },
+    { tr: 'balık', uk: 'риба', pron: 'ба-лик', ex: { tr: 'Cuma günü balık alırız.', uk: 'У п’ятницю ми купуємо рибу.' } },
+    { tr: 'sebze', uk: 'овочі', pron: 'себ-зе', ex: { tr: 'Her gün sebze yerim.', uk: 'Щодня я їм овочі.' } },
+    { tr: 'meyve', uk: 'фрукти', pron: 'мей-ве', ex: { tr: 'Taze meyve çok tatlı.', uk: 'Свіжі фрукти дуже солодкі.' } },
+    { tr: 'elma', uk: 'яблуко', pron: 'ел-ма', ex: { tr: 'Bir elma yedim.', uk: 'Я з’їв одне яблуко.' } },
+    { tr: 'çorba', uk: 'юшка', pron: 'чор-ба', ex: { tr: 'Sıcak çorba içtik.', uk: 'Ми поїли гарячої юшки.' } },
+    { tr: 'pilav', uk: 'плов', pron: 'пі-лав', ex: { tr: 'Öğlen pilav yaptım.', uk: 'На обід я зробила плов.' } },
+    { tr: 'tuz', uk: 'сіль', pron: 'туз', ex: { tr: 'Biraz tuz ekle.', uk: 'Додай трохи солі.' } },
+    { tr: 'şeker', uk: 'цукор', pron: 'ше-кер', ex: { tr: 'Çaya şeker koydum.', uk: 'Я поклала цукор у чай.' } },
+    { tr: 'yağ', uk: 'олія', pron: 'яй', ex: { tr: 'Tavaya yağ koy.', uk: 'Налий олії на сковороду.' } },
+    { tr: 'pişirmek', uk: 'готувати', pron: 'пі-шір-мек', ex: { tr: 'Yemek pişirmek istiyorum.', uk: 'Я хочу приготувати їжу.' } },
+    { tr: 'kesmek', uk: 'різати', pron: 'кес-мек', ex: { tr: 'Ekmeği kesmek lazım.', uk: 'Треба порізати хліб.' } },
+    { tr: 'tabak', uk: 'тарілка', pron: 'та-бак', ex: { tr: 'Temiz bir tabak ver.', uk: 'Дай чисту тарілку.' } },
+    { tr: 'bıçak', uk: 'ніж', pron: 'би-чак', ex: { tr: 'Bu bıçak çok keskin.', uk: 'Цей ніж дуже гострий.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'На кухні',
+      lines: [
+        { who: 'A', tr: 'Bugün ne pişirelim?', uk: 'Що будемо сьогодні готувати?' },
+        { who: 'B', tr: 'Tavuk ve pilav yapalım.', uk: 'Приготуймо курку і плов.' },
+        { who: 'A', tr: 'Peki, ekmek de alalım.', uk: 'Гаразд, купімо ще й хліб.' },
+        { who: 'B', tr: 'Tamam, ben sebze keserim.', uk: 'Добре, я поріжу овочі.' },
+      ],
+    },
+    {
+      titleUk: 'Сніданок',
+      lines: [
+        { who: 'A', tr: 'Kahvaltıda ne var?', uk: 'Що є на сніданок?' },
+        { who: 'B', tr: 'Peynir, yumurta ve süt var.', uk: 'Є сир, яйця і молоко.' },
+      ],
+    },
+  ],
+}

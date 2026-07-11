@@ -1,0 +1,61 @@
+export default {
+  id: 24,
+  title: 'Making plans (future tense)',
+  titleUk: 'Плани на майбутнє',
+  emoji: '🗓️',
+  blurbUk: 'Говоримо про майбутнє турецькою (майбутній час -acak/-ecek).',
+  grammar: {
+    titleUk: 'Майбутній час -acak/-ecek',
+    pointsUk: [
+      'Майбутній час = основа дієслова + -acak (після a, ı, o, u) або -ecek (після e, i, ö, ü) + особисте закінчення.',
+      'Особисті закінчення: -ım/-im (я), -sın/-sin (ти), нічого (він/вона), -ız/-iz (ми). Перед закінченням k → ğ: gelecek → geleceğim.',
+      'Приклади осіб: gideceğim = я піду, yapacağız = ми зробимо, gelecek = він прийде, yapacaksın = ти зробиш.',
+      'Час дії часто показують слова yarın = завтра, haftaya = наступного тижня, sonra = потім.',
+    ],
+    examples: [
+      { tr: 'Yarın okula gideceğim.', uk: 'Завтра я піду до школи.' },
+      { tr: 'Haftaya İstanbul’a gideceğiz.', uk: 'Наступного тижня ми поїдемо до Стамбула.' },
+      { tr: 'Ahmet yarın gelecek.', uk: 'Ахмет прийде завтра.' },
+    ],
+  },
+  cards: [
+    { tr: 'gideceğim', uk: 'я піду', pron: 'ґі-де-дже-ім', ex: { tr: 'Yarın okula gideceğim.', uk: 'Завтра я піду до школи.' } },
+    { tr: 'yapacağım', uk: 'я зроблю', pron: 'йа-па-джа-им', ex: { tr: 'Ödevimi yapacağım.', uk: 'Я зроблю своє домашнє завдання.' } },
+    { tr: 'geleceğim', uk: 'я прийду', pron: 'ґе-ле-дже-ім', ex: { tr: 'Akşam eve geleceğim.', uk: 'Увечері я прийду додому.' } },
+    { tr: 'göreceğiz', uk: 'ми побачимо', pron: 'ґьо-ре-дже-із', ex: { tr: 'Yarın filmi göreceğiz.', uk: 'Завтра ми побачимо фільм.' } },
+    { tr: 'alacağım', uk: 'я візьму / куплю', pron: 'а-ла-джа-им', ex: { tr: 'Yeni bir telefon alacağım.', uk: 'Я куплю новий телефон.' } },
+    { tr: 'gelecek', uk: 'він прийде', pron: 'ґе-ле-джек', ex: { tr: 'Ahmet yarın gelecek.', uk: 'Ахмет прийде завтра.' } },
+    { tr: 'yapacaksın', uk: 'ти зробиш', pron: 'йа-па-джак-син', ex: { tr: 'Yarın ne yapacaksın?', uk: 'Що ти робитимеш завтра?' } },
+    { tr: 'gidecek', uk: 'він піде', pron: 'ґі-де-джек', ex: { tr: 'O tatile gidecek.', uk: 'Він поїде у відпустку.' } },
+    { tr: 'içeceğim', uk: 'я вип’ю', pron: 'і-че-дже-ім', ex: { tr: 'Bir kahve içeceğim.', uk: 'Я вип’ю каву.' } },
+    { tr: 'yiyeceğiz', uk: 'ми поїмо', pron: 'йі-йе-дже-із', ex: { tr: 'Akşam pizza yiyeceğiz.', uk: 'Увечері ми поїмо піцу.' } },
+    { tr: 'çalışacağım', uk: 'я працюватиму', pron: 'ча-ли-ша-джа-им', ex: { tr: 'Yarın çok çalışacağım.', uk: 'Завтра я багато працюватиму.' } },
+    { tr: 'geleceğiz', uk: 'ми прийдемо', pron: 'ґе-ле-дже-із', ex: { tr: 'Partiye biz de geleceğiz.', uk: 'Ми теж прийдемо на вечірку.' } },
+    { tr: 'buluşacağız', uk: 'ми зустрінемося', pron: 'бу-лу-ша-джа-из', ex: { tr: 'Cumartesi buluşacağız.', uk: 'У суботу ми зустрінемося.' } },
+    { tr: 'randevu', uk: 'зустріч / запис', pron: 'ран-де-ву', ex: { tr: 'Doktordan randevu aldım.', uk: 'Я записався до лікаря.' } },
+    { tr: 'plan', uk: 'план', pron: 'план', ex: { tr: 'Bugün planım yok.', uk: 'Сьогодні в мене немає планів.' } },
+    { tr: 'yarın', uk: 'завтра', pron: 'йа-рин', ex: { tr: 'Yarın çok işim var.', uk: 'Завтра в мене багато справ.' } },
+    { tr: 'haftaya', uk: 'наступного тижня', pron: 'хаф-та-йа', ex: { tr: 'Haftaya İstanbul’a gideceğim.', uk: 'Наступного тижня я поїду до Стамбула.' } },
+    { tr: 'sonra', uk: 'потім', pron: 'сон-ра', ex: { tr: 'Sonra sana yazacağım.', uk: 'Потім я тобі напишу.' } },
+    { tr: 'başlayacağız', uk: 'ми почнемо', pron: 'баш-ла-йа-джа-из', ex: { tr: 'Derse birazdan başlayacağız.', uk: 'Незабаром ми почнемо урок.' } },
+    { tr: 'bekleyeceğim', uk: 'я чекатиму', pron: 'бек-ле-йе-дже-ім', ex: { tr: 'Seni burada bekleyeceğim.', uk: 'Я чекатиму на тебе тут.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Плани на завтра',
+      lines: [
+        { who: 'A', tr: 'Yarın ne yapacaksın?', uk: 'Що ти робитимеш завтра?' },
+        { who: 'B', tr: 'Sinemaya gideceğim.', uk: 'Я піду в кіно.' },
+        { who: 'A', tr: 'Ben de geleceğim.', uk: 'Я теж прийду.' },
+        { who: 'B', tr: 'Harika, saat üçte buluşacağız.', uk: 'Чудово, зустрінемося о третій.' },
+      ],
+    },
+    {
+      titleUk: 'Запис до лікаря',
+      lines: [
+        { who: 'A', tr: 'Haftaya randevun var mı?', uk: 'У тебе є запис наступного тижня?' },
+        { who: 'B', tr: 'Evet, doktora gideceğim.', uk: 'Так, я піду до лікаря.' },
+      ],
+    },
+  ],
+}

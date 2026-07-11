@@ -1,0 +1,60 @@
+export default {
+  id: 18,
+  title: 'Emotions & feelings',
+  titleUk: 'Емоції і почуття',
+  emoji: '😊',
+  blurbUk: 'Слова про емоції та почуття турецькою.',
+  grammar: {
+    titleUk: 'Емоції і почуття',
+    pointsUk: [
+      'Про свій стан кажемо через прикметник + закінчення -yım/-sın: mutluyum (я щасливий), üzgünsün (ти сумний).',
+      '«Я почуваюся...» — «kendimi ... hissediyorum»: kendimi yalnız hissediyorum (я почуваюся самотнім).',
+      'Слово «çok» (дуже) підсилює почуття: çok yorgunum (я дуже втомлений).',
+    ],
+    examples: [
+      { tr: 'Bugün çok mutluyum.', uk: 'Сьогодні я дуже щасливий.' },
+      { tr: 'Kendimi yalnız hissediyorum.', uk: 'Я почуваюся самотнім.' },
+      { tr: 'Çok yorgunum ve mutsuzum.', uk: 'Я дуже втомлений і нещасний.' },
+    ],
+  },
+  cards: [
+    { tr: 'mutlu', uk: 'щасливий', pron: 'мут-лу', ex: { tr: 'Bugün çok mutlu.', uk: 'Сьогодні дуже щасливий.' } },
+    { tr: 'üzgün', uk: 'сумний', pron: 'юз-гюн', ex: { tr: 'O çok üzgün.', uk: 'Він дуже сумний.' } },
+    { tr: 'kızgın', uk: 'сердитий', pron: 'киз-гин', ex: { tr: 'Babam biraz kızgın.', uk: 'Мій тато трохи сердитий.' } },
+    { tr: 'yorgun', uk: 'втомлений', pron: 'йор-гун', ex: { tr: 'Bugün çok yorgun.', uk: 'Сьогодні дуже втомлений.' } },
+    { tr: 'heyecanlı', uk: 'схвильований', pron: 'хей-е-джан-ли', ex: { tr: 'Sınav için heyecanlı.', uk: 'Схвильований через іспит.' } },
+    { tr: 'korkmuş', uk: 'наляканий', pron: 'корк-муш', ex: { tr: 'Çocuk çok korkmuş.', uk: 'Дитина дуже налякана.' } },
+    { tr: 'mutsuz', uk: 'нещасний', pron: 'мут-суз', ex: { tr: 'Neden mutsuz görünüyorsun?', uk: 'Чому ти виглядаєш нещасним?' } },
+    { tr: 'sakin', uk: 'спокійний', pron: 'са-кін', ex: { tr: 'Lütfen sakin ol.', uk: 'Будь ласка, будь спокійним.' } },
+    { tr: 'endişeli', uk: 'занепокоєний', pron: 'ен-ді-ше-лі', ex: { tr: 'Annem çok endişeli.', uk: 'Моя мама дуже занепокоєна.' } },
+    { tr: 'gururlu', uk: 'гордий', pron: 'гу-рур-лу', ex: { tr: 'Seninle çok gururlu.', uk: 'Дуже гордий тобою.' } },
+    { tr: 'şaşkın', uk: 'здивований', pron: 'шаш-кин', ex: { tr: 'Haberle çok şaşkın.', uk: 'Дуже здивований новиною.' } },
+    { tr: 'sevinç', uk: 'радість', pron: 'се-вінч', ex: { tr: 'Gözlerinde sevinç var.', uk: 'У твоїх очах радість.' } },
+    { tr: 'korku', uk: 'страх', pron: 'кор-ку', ex: { tr: 'Karanlıktan korku duyuyorum.', uk: 'Я відчуваю страх темряви.' } },
+    { tr: 'aşk', uk: 'кохання', pron: 'ашк', ex: { tr: 'Bu bir aşk hikayesi.', uk: 'Це історія кохання.' } },
+    { tr: 'yalnız', uk: 'самотній', pron: 'йал-низ', ex: { tr: 'Kendimi yalnız hissediyorum.', uk: 'Я почуваюся самотнім.' } },
+    { tr: 'huzurlu', uk: 'умиротворений', pron: 'ху-зур-лу', ex: { tr: 'Burada çok huzurlu.', uk: 'Тут дуже умиротворено.' } },
+    { tr: 'Kendimi iyi hissediyorum', uk: 'Я почуваюся добре', pron: 'кен-ді-мі і-йі хіс-се-ді-йо-рум', ex: { tr: 'Bugün Kendimi iyi hissediyorum.', uk: 'Сьогодні я почуваюся добре.' } },
+    { tr: 'Kendimi kötü hissediyorum', uk: 'Я почуваюся погано', pron: 'кен-ді-мі кё-тю хіс-се-ді-йо-рум', ex: { tr: 'Maalesef Kendimi kötü hissediyorum.', uk: 'На жаль, я почуваюся погано.' } },
+    { tr: 'gülümsemek', uk: 'усміхатися', pron: 'гю-люм-се-мек', ex: { tr: 'O bana gülümsemek istiyor.', uk: 'Вона хоче мені усміхнутися.' } },
+    { tr: 'ağlamak', uk: 'плакати', pron: 'а-ла-мак', ex: { tr: 'Bebek ağlamak istiyor.', uk: 'Немовля хоче плакати.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Як почуваєшся?',
+      lines: [
+        { who: 'A', tr: 'Bugün nasılsın?', uk: 'Як ти сьогодні?' },
+        { who: 'B', tr: 'Kendimi iyi hissediyorum.', uk: 'Я почуваюся добре.' },
+        { who: 'A', tr: 'Neden bu kadar mutlu?', uk: 'Чому такий щасливий?' },
+        { who: 'B', tr: 'Sınavı geçtim, çok heyecanlı!', uk: 'Я склав іспит, дуже схвильований!' },
+      ],
+    },
+    {
+      titleUk: 'Поганий день',
+      lines: [
+        { who: 'A', tr: 'Neden üzgün görünüyorsun?', uk: 'Чому ти виглядаєш сумним?' },
+        { who: 'B', tr: 'Çok yorgun ve mutsuzum.', uk: 'Я дуже втомлений і нещасний.' },
+      ],
+    },
+  ],
+}

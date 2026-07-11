@@ -1,0 +1,51 @@
+export default {
+  id: 3,
+  title: 'Days of the week & basic time expressions',
+  titleUk: 'Дні тижня та час',
+  emoji: '📅',
+  blurbUk: 'Дні тижня, частини доби й прості вирази про час.',
+  grammar: {
+    titleUk: 'Дні тижня та вислови про час',
+    pointsUk: [
+      'Назви днів пишуться з великої літери: Pazartesi, Salı, Pazar.',
+      'Щоб сказати «у такий-то день», додають günü: Salı günü — «у вівторок».',
+      'Частини доби sabah (ранок), öğle (полудень), akşam (вечір) вказують, коли щось відбувається.',
+    ],
+    examples: [
+      { tr: 'Salı günü buluşalım.', uk: 'Зустріньмося у вівторок.' },
+      { tr: 'Sabah kahve içerim.', uk: 'Уранці я п’ю каву.' },
+    ],
+  },
+  cards: [
+    { tr: 'Pazartesi', uk: 'понеділок', pron: 'па-зар-те-сі', ex: { tr: 'Pazartesi işe gidiyorum.', uk: 'У понеділок я йду на роботу.' } },
+    { tr: 'Salı', uk: 'вівторок', pron: 'са-ли', ex: { tr: 'Salı günü buluşalım.', uk: 'Зустріньмося у вівторок.' } },
+    { tr: 'Çarşamba', uk: 'середа', pron: 'чар-шам-ба', ex: { tr: 'Çarşamba tatil.', uk: 'У середу вихідний.' } },
+    { tr: 'Perşembe', uk: 'четвер', pron: 'пер-шем-бе', ex: { tr: 'Perşembe dersim var.', uk: 'У четвер у мене заняття.' } },
+    { tr: 'Cuma', uk: 'п’ятниця', pron: 'джу-ма', ex: { tr: 'Cuma akşamı sinema.', uk: 'У п’ятницю ввечері кіно.' } },
+    { tr: 'Cumartesi', uk: 'субота', pron: 'джу-мар-те-сі', ex: { tr: 'Cumartesi geç kalkarım.', uk: 'У суботу я встаю пізно.' } },
+    { tr: 'Pazar', uk: 'неділя', pron: 'па-зар', ex: { tr: 'Pazar günü dinleniyorum.', uk: 'У неділю я відпочиваю.' } },
+    { tr: 'bugün', uk: 'сьогодні', pron: 'бу-ґюн', ex: { tr: 'Bugün hava güzel.', uk: 'Сьогодні гарна погода.' } },
+    { tr: 'yarın', uk: 'завтра', pron: 'я-рин', ex: { tr: 'Yarın görüşürüz.', uk: 'Побачимося завтра.' } },
+    { tr: 'dün', uk: 'вчора', pron: 'дюн', ex: { tr: 'Dün çok yorgundum.', uk: 'Вчора я був дуже втомлений.' } },
+    { tr: 'hafta', uk: 'тиждень', pron: 'хаф-та', ex: { tr: 'Bu hafta çok meşgulüm.', uk: 'Цього тижня я дуже зайнята.' } },
+    { tr: 'hafta sonu', uk: 'вихідні', pron: 'хаф-та со-ну', ex: { tr: 'Hafta sonu ne yapıyorsun?', uk: 'Що ти робиш на вихідних?' } },
+    { tr: 'gün', uk: 'день', pron: 'ґюн', ex: { tr: 'Güzel bir gün.', uk: 'Гарний день.' } },
+    { tr: 'sabah', uk: 'ранок', pron: 'са-бах', ex: { tr: 'Sabah kahve içerim.', uk: 'Уранці я п’ю каву.' } },
+    { tr: 'öğle', uk: 'полудень', pron: 'ой-ле', ex: { tr: 'Öğle yemeği hazır.', uk: 'Обід готовий.' } },
+    { tr: 'akşam', uk: 'вечір', pron: 'ак-шам', ex: { tr: 'Akşam eve geliyorum.', uk: 'Увечері я приходжу додому.' } },
+    { tr: 'gece', uk: 'ніч', pron: 'ґе-дже', ex: { tr: 'Gece geç yattım.', uk: 'Уночі я пізно ліг спати.' } },
+    { tr: 'şimdi', uk: 'зараз', pron: 'шім-ді', ex: { tr: 'Şimdi meşgulüm.', uk: 'Зараз я зайнята.' } },
+    { tr: 'Saat kaç?', uk: 'Котра година?', pron: 'са-ат кач', ex: { tr: 'Affedersin, saat kaç?', uk: 'Вибач, котра година?' } },
+    { tr: 'her gün', uk: 'щодня', pron: 'хер ґюн', ex: { tr: 'Her gün Türkçe çalışıyorum.', uk: 'Я вчу турецьку щодня.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Плани на вихідні',
+      lines: [
+        { who: 'A', tr: 'Hafta sonu ne yapıyorsun?', uk: 'Що ти робиш на вихідних?' },
+        { who: 'B', tr: 'Cumartesi dinleniyorum, pazar gezeriz.', uk: 'У суботу відпочиваю, у неділю погуляємо.' },
+        { who: 'A', tr: 'Harika, yarın konuşuruz.', uk: 'Чудово, поговоримо завтра.' },
+      ],
+    },
+  ],
+}

@@ -1,0 +1,60 @@
+export default {
+  id: 1,
+  title: 'Greetings & introducing yourself',
+  titleUk: 'Привітання та знайомство',
+  emoji: '👋',
+  blurbUk: 'Перші слова: як привітатися, познайомитися й попрощатися.',
+  grammar: {
+    titleUk: 'Привітання та закінчення -sın/-sin',
+    pointsUk: [
+      'У простих привітаннях турецька не має окремого слова для «є/бути»: nasıl («як») + закінчення -sın дає nasılsın? — «як ти?».',
+      'Закінчення 2-ї особи -sın/-sin/-sun/-sün змінюється за гармонією голосних (nasılsın, nerelisin).',
+      'Розрізняй формальне й неформальне: Selam неформальне, а Merhaba та İyi günler ввічливіші.',
+    ],
+    examples: [
+      { tr: 'Nasılsın?', uk: 'Як ти?' },
+      { tr: 'Sen nerelisin?', uk: 'Ти звідки?' },
+    ],
+  },
+  cards: [
+    { tr: 'Merhaba', uk: 'Привіт', pron: 'мер-ха-ба', ex: { tr: 'Merhaba, nasılsın?', uk: 'Привіт, як справи?' } },
+    { tr: 'Selam', uk: 'Привіт (неформально)', pron: 'се-лям', ex: { tr: 'Selam! Ne haber?', uk: 'Привіт! Як справи?' } },
+    { tr: 'Günaydın', uk: 'Доброго ранку', pron: 'гюн-ай-дин', ex: { tr: 'Günaydın aşkım.', uk: 'Доброго ранку, коханий.' } },
+    { tr: 'İyi günler', uk: 'Доброго дня', pron: 'і-йі ґюн-лер', ex: { tr: 'İyi günler efendim.', uk: 'Доброго дня, пане.' } },
+    { tr: 'İyi akşamlar', uk: 'Доброго вечора', pron: 'і-йі ак-шам-лар', ex: { tr: 'İyi akşamlar canım.', uk: 'Доброго вечора, люба.' } },
+    { tr: 'İyi geceler', uk: 'На добраніч', pron: 'і-йі ґе-дже-лер', ex: { tr: 'İyi geceler, tatlı rüyalar.', uk: 'На добраніч, солодких снів.' } },
+    { tr: 'Nasılsın?', uk: 'Як справи?', pron: 'на-сил-син', ex: { tr: 'Merhaba, nasılsın?', uk: 'Привіт, як справи?' } },
+    { tr: 'İyiyim', uk: 'У мене все добре', pron: 'і-йі-йім', ex: { tr: 'İyiyim, teşekkür ederim.', uk: 'Все добре, дякую.' } },
+    { tr: 'Teşekkür ederim', uk: 'Дякую', pron: 'те-шек-кюр е-де-рім', ex: { tr: 'Yardımın için teşekkür ederim.', uk: 'Дякую за твою допомогу.' } },
+    { tr: 'Rica ederim', uk: 'Будь ласка (у відповідь)', pron: 'рі-джа е-де-рім', ex: { tr: 'Rica ederim, ne demek.', uk: 'Будь ласка, нема за що.' } },
+    { tr: 'Adın ne?', uk: 'Як тебе звати?', pron: 'а-дин не', ex: { tr: 'Merhaba, adın ne?', uk: 'Привіт, як тебе звати?' } },
+    { tr: 'Benim adım', uk: 'Мене звати', pron: 'бе-нім а-дим', ex: { tr: 'Benim adım Olena.', uk: 'Мене звати Олена.' } },
+    { tr: 'Memnun oldum', uk: 'Приємно познайомитися', pron: 'мем-нун ол-дум', ex: { tr: 'Tanıştığımıza memnun oldum.', uk: 'Приємно познайомитися.' } },
+    { tr: 'Nerelisin?', uk: 'Звідки ти?', pron: 'не-ре-лі-сін', ex: { tr: 'Sen nerelisin?', uk: 'Ти звідки?' } },
+    { tr: 'Ukraynalıyım', uk: 'Я з України', pron: 'ук-рай-на-ли-йим', ex: { tr: 'Ben Ukraynalıyım.', uk: 'Я з України.' } },
+    { tr: 'Hoş geldin', uk: 'Ласкаво просимо', pron: 'хош ґель-дін', ex: { tr: 'Hoş geldin, buyur.', uk: 'Ласкаво просимо, проходь.' } },
+    { tr: 'Hoşça kal', uk: 'Бувай', pron: 'хош-ча кал', ex: { tr: 'Hoşça kal, görüşürüz.', uk: 'Бувай, побачимося.' } },
+    { tr: 'Görüşürüz', uk: 'Побачимося', pron: 'ґьо-рю-шю-рюз', ex: { tr: 'Yarın görüşürüz.', uk: 'Побачимося завтра.' } },
+    { tr: 'Evet', uk: 'Так', pron: 'е-вет', ex: { tr: 'Evet, doğru.', uk: 'Так, правильно.' } },
+    { tr: 'Hayır', uk: 'Ні', pron: 'ха-йир', ex: { tr: 'Hayır, teşekkürler.', uk: 'Ні, дякую.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Перша зустріч',
+      lines: [
+        { who: 'A', tr: 'Merhaba!', uk: 'Привіт!' },
+        { who: 'B', tr: 'Merhaba, nasılsın?', uk: 'Привіт, як справи?' },
+        { who: 'A', tr: 'İyiyim, teşekkür ederim. Sen?', uk: 'Все добре, дякую. А ти?' },
+        { who: 'B', tr: 'Ben de iyiyim.', uk: 'У мене теж усе добре.' },
+      ],
+    },
+    {
+      titleUk: 'Знайомство',
+      lines: [
+        { who: 'A', tr: 'Adın ne?', uk: 'Як тебе звати?' },
+        { who: 'B', tr: 'Benim adım Olena. Sen?', uk: 'Мене звати Олена. А тебе?' },
+        { who: 'A', tr: 'Ben Deniz. Memnun oldum.', uk: 'Я Деніз. Приємно познайомитися.' },
+      ],
+    },
+  ],
+}

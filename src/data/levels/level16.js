@@ -1,0 +1,60 @@
+export default {
+  id: 16,
+  title: 'House & home items',
+  titleUk: 'Дім і речі вдома',
+  emoji: '🏠',
+  blurbUk: 'Слова про дім та речі вдома турецькою.',
+  grammar: {
+    titleUk: 'Дім і речі вдома',
+    pointsUk: [
+      'Де щось знаходиться — закінчення -da/-de: evde (вдома), mutfakta (на кухні), masada (на столі).',
+      '«Поряд із чимось» — конструкція «-ın yanında»: pencerenin yanında (біля вікна).',
+      'Присвійність: «benim» + слово з закінченням -ım/-im: benim evim (мій дім), benim odam (моя кімната).',
+    ],
+    examples: [
+      { tr: 'Anahtar masada.', uk: 'Ключ на столі.' },
+      { tr: 'Masa pencerenin yanında.', uk: 'Стіл біля вікна.' },
+      { tr: 'Benim evim çok sıcak.', uk: 'Мій дім дуже теплий.' },
+    ],
+  },
+  cards: [
+    { tr: 'ev', uk: 'дім', pron: 'ев', ex: { tr: 'Evim çok sıcak.', uk: 'Мій дім дуже теплий.' } },
+    { tr: 'oda', uk: 'кімната', pron: 'о-да', ex: { tr: 'Oda çok temiz.', uk: 'Кімната дуже чиста.' } },
+    { tr: 'mutfak', uk: 'кухня', pron: 'мут-фак', ex: { tr: 'Mutfak çok büyük.', uk: 'Кухня дуже велика.' } },
+    { tr: 'banyo', uk: 'ванна кімната', pron: 'бан-йо', ex: { tr: 'Banyo yukarıda.', uk: 'Ванна кімната нагорі.' } },
+    { tr: 'salon', uk: 'вітальня', pron: 'са-лон', ex: { tr: 'Salon çok geniş.', uk: 'Вітальня дуже простора.' } },
+    { tr: 'yatak', uk: 'ліжко', pron: 'йа-так', ex: { tr: 'Yatak çok rahat.', uk: 'Ліжко дуже зручне.' } },
+    { tr: 'masa', uk: 'стіл', pron: 'ма-са', ex: { tr: 'Masa pencerenin yanında.', uk: 'Стіл біля вікна.' } },
+    { tr: 'sandalye', uk: 'стілець', pron: 'сан-дал-йе', ex: { tr: 'Sandalye kırıldı.', uk: 'Стілець зламався.' } },
+    { tr: 'kapı', uk: 'двері', pron: 'ка-пи', ex: { tr: 'Kapı açık.', uk: 'Двері відчинені.' } },
+    { tr: 'pencere', uk: 'вікно', pron: 'пен-дже-ре', ex: { tr: 'Pencere kapalı.', uk: 'Вікно зачинене.' } },
+    { tr: 'dolap', uk: 'шафа', pron: 'до-лап', ex: { tr: 'Dolap çok dolu.', uk: 'Шафа дуже повна.' } },
+    { tr: 'buzdolabı', uk: 'холодильник', pron: 'буз-до-ла-би', ex: { tr: 'Buzdolabı boş.', uk: 'Холодильник порожній.' } },
+    { tr: 'televizyon', uk: 'телевізор', pron: 'те-ле-віз-йон', ex: { tr: 'Televizyon açık.', uk: 'Телевізор увімкнений.' } },
+    { tr: 'lamba', uk: 'лампа', pron: 'лам-ба', ex: { tr: 'Lamba çok parlak.', uk: 'Лампа дуже яскрава.' } },
+    { tr: 'halı', uk: 'килим', pron: 'ха-ли', ex: { tr: 'Halı çok yumuşak.', uk: 'Килим дуже мʼякий.' } },
+    { tr: 'perde', uk: 'штора', pron: 'пер-де', ex: { tr: 'Perde mavi.', uk: 'Штора синя.' } },
+    { tr: 'ayna', uk: 'дзеркало', pron: 'ай-на', ex: { tr: 'Ayna duvarda.', uk: 'Дзеркало на стіні.' } },
+    { tr: 'duvar', uk: 'стіна', pron: 'ду-вар', ex: { tr: 'Duvar beyaz.', uk: 'Стіна біла.' } },
+    { tr: 'anahtar', uk: 'ключ', pron: 'а-нах-тар', ex: { tr: 'Anahtar masada.', uk: 'Ключ на столі.' } },
+    { tr: 'bahçe', uk: 'сад', pron: 'бах-че', ex: { tr: 'Bahçe çok güzel.', uk: 'Сад дуже гарний.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Вдома',
+      lines: [
+        { who: 'A', tr: 'Odan nerede?', uk: 'Де твоя кімната?' },
+        { who: 'B', tr: 'Mutfağın yanında.', uk: 'Поряд із кухнею.' },
+        { who: 'A', tr: 'Salon da orada mı?', uk: 'Вітальня теж там?' },
+        { who: 'B', tr: 'Evet, kapının solunda.', uk: 'Так, ліворуч від дверей.' },
+      ],
+    },
+    {
+      titleUk: 'Меблі',
+      lines: [
+        { who: 'A', tr: 'Yatak çok rahat mı?', uk: 'Ліжко дуже зручне?' },
+        { who: 'B', tr: 'Evet, ama masa küçük.', uk: 'Так, але стіл маленький.' },
+      ],
+    },
+  ],
+}

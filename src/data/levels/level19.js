@@ -1,0 +1,60 @@
+export default {
+  id: 19,
+  title: 'Body & health',
+  titleUk: 'Тіло і здоровʼя',
+  emoji: '🩺',
+  blurbUk: 'Слова про тіло та здоровʼя турецькою.',
+  grammar: {
+    titleUk: 'Тіло, біль і хвороба',
+    pointsUk: [
+      'Частини тіла беруть присвійний суфікс: baş (голова) → başım (моя голова), diş → dişim (мій зуб).',
+      'Дієслово ağrımak = боліти. Кажемо «частина тіла + присвійний суфікс + ağrıyor»: Başım ağrıyor = у мене болить голова.',
+      '«Я хворий» = Hastayım (hasta + суфікс -yım). Так само: Yorgunum = я втомлений.',
+    ],
+    examples: [
+      { tr: 'Dişim ağrıyor.', uk: 'У мене болить зуб.' },
+      { tr: 'Bugün hastayım.', uk: 'Сьогодні я хворий.' },
+      { tr: 'Kulağım ağrıyor.', uk: 'У мене болить вухо.' },
+    ],
+  },
+  cards: [
+    { tr: 'baş', uk: 'голова', pron: 'баш', ex: { tr: 'Başım çok büyük.', uk: 'Моя голова дуже велика.' } },
+    { tr: 'göz', uk: 'око', pron: 'гёз', ex: { tr: 'Gözlerin çok güzel.', uk: 'Твої очі дуже гарні.' } },
+    { tr: 'el', uk: 'рука (кисть)', pron: 'ель', ex: { tr: 'Elim çok soğuk.', uk: 'Моя рука дуже холодна.' } },
+    { tr: 'kol', uk: 'рука (плече)', pron: 'кол', ex: { tr: 'Kolum ağrıyor.', uk: 'Моя рука болить.' } },
+    { tr: 'ayak', uk: 'нога (ступня)', pron: 'а-йак', ex: { tr: 'Ayak çok yorgun.', uk: 'Нога дуже втомлена.' } },
+    { tr: 'karın', uk: 'живіт', pron: 'ка-рин', ex: { tr: 'Karnım aç.', uk: 'Мій живіт голодний.' } },
+    { tr: 'burun', uk: 'ніс', pron: 'бу-рун', ex: { tr: 'Burnum tıkalı.', uk: 'Мій ніс закладений.' } },
+    { tr: 'ağız', uk: 'рот', pron: 'а-из', ex: { tr: 'Ağzını aç lütfen.', uk: 'Відкрий рот, будь ласка.' } },
+    { tr: 'kulak', uk: 'вухо', pron: 'ку-лак', ex: { tr: 'Kulağım ağrıyor.', uk: 'Моє вухо болить.' } },
+    { tr: 'diş', uk: 'зуб', pron: 'діш', ex: { tr: 'Dişim çok ağrıyor.', uk: 'Мій зуб дуже болить.' } },
+    { tr: 'bacak', uk: 'нога (кінцівка)', pron: 'ба-джак', ex: { tr: 'Bacağım kırıldı.', uk: 'Моя нога зламалася.' } },
+    { tr: 'kalp', uk: 'серце', pron: 'кальп', ex: { tr: 'Kalbim hızlı atıyor.', uk: 'Моє серце швидко бʼється.' } },
+    { tr: 'saç', uk: 'волосся', pron: 'сач', ex: { tr: 'Saçın çok uzun.', uk: 'Твоє волосся дуже довге.' } },
+    { tr: 'hasta', uk: 'хворий', pron: 'хас-та', ex: { tr: 'Bugün çok hasta.', uk: 'Сьогодні дуже хворий.' } },
+    { tr: 'doktor', uk: 'лікар', pron: 'док-тор', ex: { tr: 'Doktor beni muayene etti.', uk: 'Лікар оглянув мене.' } },
+    { tr: 'ilaç', uk: 'ліки', pron: 'і-лач', ex: { tr: 'İlaç almam gerekiyor.', uk: 'Мені потрібно прийняти ліки.' } },
+    { tr: 'ateş', uk: 'температура (жар)', pron: 'а-теш', ex: { tr: 'Yüksek ateş var.', uk: 'Є висока температура.' } },
+    { tr: 'Başım ağrıyor', uk: 'У мене болить голова', pron: 'ба-шим а-ри-йор', ex: { tr: 'Bugün Başım ağrıyor.', uk: 'Сьогодні у мене болить голова.' } },
+    { tr: 'Hastayım', uk: 'Я хворий', pron: 'хас-та-йим', ex: { tr: 'Maalesef Hastayım.', uk: 'На жаль, я хворий.' } },
+    { tr: 'Doktora gitmeliyim', uk: 'Мені треба до лікаря', pron: 'док-то-ра гіт-ме-лі-йім', ex: { tr: 'Yarın Doktora gitmeliyim.', uk: 'Завтра мені треба до лікаря.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'У лікаря',
+      lines: [
+        { who: 'A', tr: 'Neyiniz var?', uk: 'Що вас турбує?' },
+        { who: 'B', tr: 'Başım ağrıyor ve hastayım.', uk: 'У мене болить голова, і я хворий.' },
+        { who: 'A', tr: 'Ateşiniz var mı?', uk: 'У вас є температура?' },
+        { who: 'B', tr: 'Evet, bu ilacı almalıyım.', uk: 'Так, мені треба прийняти ці ліки.' },
+      ],
+    },
+    {
+      titleUk: 'Погане самопочуття',
+      lines: [
+        { who: 'A', tr: 'Karnın mı ağrıyor?', uk: 'У тебе болить живіт?' },
+        { who: 'B', tr: 'Evet, doktora gitmeliyim.', uk: 'Так, мені треба до лікаря.' },
+      ],
+    },
+  ],
+}

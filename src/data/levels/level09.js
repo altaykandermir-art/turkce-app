@@ -1,0 +1,60 @@
+export default {
+  id: 9,
+  title: 'Simple romantic sentences',
+  titleUk: 'Романтичні фрази',
+  emoji: '💘',
+  blurbUk: 'Прості романтичні та ніжні фрази турецькою.',
+  grammar: {
+    titleUk: 'Як сказати «я тебе кохаю»',
+    pointsUk: [
+      'seni означає «тебе» (знахідний відмінок від sen = ти). Тому Seni seviyorum = Тебе кохаю.',
+      'Почуття виражають дієсловом із суфіксом -yorum (я): seviyorum (кохаю), özledim (сумую), düşünüyorum (думаю).',
+      'Пестливі звертання ставлять окремо: aşkım (кохання моє), canım (душе моя).',
+    ],
+    examples: [
+      { tr: 'Seni seviyorum.', uk: 'Я тебе кохаю.' },
+      { tr: 'Seni özledim.', uk: 'Я за тобою сумую.' },
+      { tr: 'İyi geceler, aşkım.', uk: 'На добраніч, кохання моє.' },
+    ],
+  },
+  cards: [
+    { tr: 'Seni seviyorum', uk: 'Я тебе кохаю', pron: 'се-ні се-ві-йо-рум', ex: { tr: 'Çok seni seviyorum.', uk: 'Я дуже тебе кохаю.' } },
+    { tr: 'Seni özledim', uk: 'Я за тобою сумую', pron: 'се-ні ьоз-ле-дім', ex: { tr: 'Bugün seni özledim.', uk: 'Сьогодні я за тобою сумую.' } },
+    { tr: 'Kalbim senin', uk: 'Моє серце твоє', pron: 'кал-бім се-нін', ex: { tr: 'Sonsuza dek kalbim senin.', uk: 'Навіки моє серце твоє.' } },
+    { tr: 'Sen benim her şeyimsin', uk: 'Ти моє все', pron: 'сен бе-нім хер ше-йім-сін', ex: { tr: 'Biliyorsun, sen benim her şeyimsin.', uk: 'Ти знаєш, ти моє все.' } },
+    { tr: 'Seninle mutluyum', uk: 'Я щасливий з тобою', pron: 'се-нін-ле мут-лу-йум', ex: { tr: 'Her gün seninle mutluyum.', uk: 'Щодня я щасливий з тобою.' } },
+    { tr: 'Sana aşığım', uk: 'Я закоханий у тебе', pron: 'са-на а-ши-йим', ex: { tr: 'İlk günden beri sana aşığım.', uk: 'Від першого дня я закоханий у тебе.' } },
+    { tr: 'Gözlerin çok güzel', uk: 'Твої очі дуже гарні', pron: 'ґьоз-ле-рін чок ґю-зель', ex: { tr: 'Senin gözlerin çok güzel.', uk: 'Твої очі дуже гарні.' } },
+    { tr: 'Sensiz olamam', uk: 'Я не можу без тебе', pron: 'сен-сіз о-ла-мам', ex: { tr: 'Artık sensiz olamam.', uk: 'Тепер я не можу без тебе.' } },
+    { tr: 'Beni mutlu ediyorsun', uk: 'Ти робиш мене щасливим', pron: 'бе-ні мут-лу е-ді-йор-сун', ex: { tr: 'Her zaman beni mutlu ediyorsun.', uk: 'Ти завжди робиш мене щасливим.' } },
+    { tr: 'Aşkım', uk: 'Кохання моє', pron: 'аш-ким', ex: { tr: 'İyi geceler, aşkım.', uk: 'На добраніч, кохання моє.' } },
+    { tr: 'Canım', uk: 'Душе моя (любий/люба)', pron: 'джа-ним', ex: { tr: 'Günaydın, canım.', uk: 'Доброго ранку, душе моя.' } },
+    { tr: 'Seni düşünüyorum', uk: 'Я думаю про тебе', pron: 'се-ні дю-шю-ню-йо-рум', ex: { tr: 'Her an seni düşünüyorum.', uk: 'Кожної миті я думаю про тебе.' } },
+    { tr: 'Elini tut', uk: 'Візьми мене за руку', pron: 'е-лі-ні тут', ex: { tr: 'Gel, elimi tut.', uk: 'Ходи, візьми мене за руку.' } },
+    { tr: 'Beni bırakma', uk: 'Не залишай мене', pron: 'бе-ні би-рак-ма', ex: { tr: 'Ne olur, beni bırakma.', uk: 'Прошу, не залишай мене.' } },
+    { tr: 'Sen benim güneşimsin', uk: 'Ти моє сонце', pron: 'сен бе-нім ґю-не-шім-сін', ex: { tr: 'Benim için sen benim güneşimsin.', uk: 'Для мене ти моє сонце.' } },
+    { tr: 'Seninle her şey güzel', uk: 'З тобою все прекрасне', pron: 'се-нін-ле хер шей ґю-зель', ex: { tr: 'İnan bana, seninle her şey güzel.', uk: 'Повір мені, з тобою все прекрасне.' } },
+    { tr: 'Seni çok seviyorum', uk: 'Я дуже тебе кохаю', pron: 'се-ні чок се-ві-йо-рум', ex: { tr: 'Bunu bil, seni çok seviyorum.', uk: 'Знай це, я дуже тебе кохаю.' } },
+    { tr: 'Kalbim senin için atıyor', uk: 'Моє серце б’ється для тебе', pron: 'кал-бім се-нін і-чін а-ти-йор', ex: { tr: 'Sadece kalbim senin için atıyor.', uk: 'Тільки моє серце б’ється для тебе.' } },
+  ],
+  dialogues: [
+    {
+      titleUk: 'Ніжні слова',
+      lines: [
+        { who: 'A', tr: 'Seni özledim, aşkım.', uk: 'Я за тобою сумую, кохання моє.' },
+        { who: 'B', tr: 'Ben de seni çok özledim.', uk: 'Я теж дуже за тобою сумую.' },
+        { who: 'A', tr: 'Sensiz olamam, biliyorsun.', uk: 'Я не можу без тебе, ти знаєш.' },
+        { who: 'B', tr: 'Kalbim senin, canım.', uk: 'Моє серце твоє, душе моя.' },
+      ],
+    },
+    {
+      titleUk: 'Освідчення',
+      lines: [
+        { who: 'A', tr: 'Sana bir şey söylemek istiyorum.', uk: 'Я хочу тобі щось сказати.' },
+        { who: 'B', tr: 'Söyle, dinliyorum.', uk: 'Кажи, я слухаю.' },
+        { who: 'A', tr: 'Seni seviyorum, sen benim her şeyimsin.', uk: 'Я тебе кохаю, ти моє все.' },
+        { who: 'B', tr: 'Ben de seni seviyorum.', uk: 'Я теж тебе кохаю.' },
+      ],
+    },
+  ],
+}
